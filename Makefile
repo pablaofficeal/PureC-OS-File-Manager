@@ -47,7 +47,7 @@ package: all
 	rm -f $(OUT)/$(NAME)-*.pkg.tar.gz*
 	python3 $(ROOT_DIR)/mk/pkg/mkpkg.py --name $(NAME) --version $(VERSION)-$(PKGREL) \
 		--desc "File manager (list and grid views, copy and move with progress)" -o $(OUT) \
-		--depend "libgui" --depend "video-backend>=1.1.0" --depend "libc" \
+		--depend "libgui>=2.2.4" --depend "video-backend>=1.1.0" --depend "libc" \
 		--file usr/bin/$(NAME)=$(TARGET) \
 		--file etc/files/open.conf=$(CURDIR)/open.conf \
 		--file usr/share/applications/$(NAME).desktop=$(CURDIR)/$(NAME).desktop
